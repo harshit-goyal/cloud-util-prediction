@@ -1,6 +1,5 @@
 # Cloud Resource Utilization Prediction (Random Forest + Baselines)
 
-Production-ready, **GitHub-friendly** code for the paper (AICompS 2025, Track 2.1).
 
 ## Quickstart
 ```bash
